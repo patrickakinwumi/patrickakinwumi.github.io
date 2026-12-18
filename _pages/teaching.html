@@ -1,12 +1,22 @@
+
 ---
 layout: archive
-title: "Teaching"
+title: "Teaching & Mentoring"
 permalink: /teaching/
 author_profile: true
 ---
 
-{% include base_path %}
+<p>
+My teaching interests lie at the intersection of artificial intelligence,
+computational thinking, data science, and learning sciences.
+</p>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+{% assign teaching_entries = site.teaching | sort: "date" | reverse %}
+
+{% if teaching_entries.size > 0 %}
+  <h2>Teaching Experience</h2>
+
+  {% for post in teaching_entries %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endif %}
