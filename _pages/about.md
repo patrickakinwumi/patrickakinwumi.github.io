@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Learning and Intelligence Across Biological and Artificial Systems"
 author_profile: true
 redirect_from: 
   - /about/
@@ -8,11 +8,7 @@ redirect_from:
 ---
 
 
-I am an interdisciplinary artificial intelligence researcher and Ph.D. student in Learning Sciences at Clemson University. My research investigates learning as a fundamental property of intelligence across biological and artificial systems.
-
-Bridging computational neuroscience, cognitive modeling, and machine learning, I explore foundational questions concerning learning, adaptation, reasoning, and intelligent behavior. My goal is to advance trustworthy, adaptive, and human-centered artificial intelligence.
-
-My interdisciplinary perspective is informed by an MSc in Applied Artificial Intelligence and Data Analytics and a BSc in Biochemistry, integrating computational and biological perspectives on intelligence.
+I am an interdisciplinary artificial intelligence researcher and Ph.D. student in Learning Sciences at Clemson University. My research investigates learning as a fundamental property of intelligence across biological and artificial systems. Bridging computational neuroscience, cognitive modeling, and machine learning, I explore foundational questions concerning learning, adaptation, reasoning, and intelligent behavior. My goal is to advance trustworthy, adaptive, and human-centered artificial intelligence. My interdisciplinary perspective is informed by an MSc in Applied Artificial Intelligence and Data Analytics and a BSc in Biochemistry, integrating computational and biological perspectives on intelligence.
 
 ## Research Interests
 
