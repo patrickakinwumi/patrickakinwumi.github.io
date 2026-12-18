@@ -15,7 +15,7 @@ main:
     url: /teaching/
 
   - title: "CV"
-    url: /cv/
+    url: "https://docs.google.com/document/d/1MNk06BpxxIHfWjOQFIq0JRzWclBCjQ8p/edit"
 
   - title: "Contact"
     url: /contact/
