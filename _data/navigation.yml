@@ -1,24 +1,24 @@
 main:
   - title: "Home"
-    url: /
+    url: "https://patrickakinwumi.github.io/"
 
   - title: "Research"
-    url: /research/
+    url: "https://patrickakinwumi.github.io/research/"
 
   - title: "Publications"
-    url: /publications/
+    url: "https://patrickakinwumi.github.io/publications/"
 
   - title: "Projects"
-    url: /projects/
+    url: "https://patrickakinwumi.github.io/projects/"
 
   - title: "Teaching"
-    url: /teaching/
+    url: "https://patrickakinwumi.github.io/teaching/"
 
   - title: "Honors & Awards"
-    url: /awards/
+    url: "https://patrickakinwumi.github.io/awards/"
 
   - title: "CV"
     url: "https://docs.google.com/document/d/1MNk06BpxxIHfWjOQFIq0JRzWclBCjQ8p/edit"
 
   - title: "Contact"
-    url: /contact/
+    url: "https://patrickakinwumi.github.io/contact/"
