@@ -23,7 +23,7 @@ repository               : "patrickakinwumi/patrickakinwumi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Photoo.jpg"
+  avatar           : "Photoo.jpeg"
   name             : "Patrick Akinwumi"
   pronouns         : 
   bio              : "AI Researcher | Ph.D. Student in Learning Sciences | Computational Neuroscience, Cognitive Modeling, and Machine Learning"
