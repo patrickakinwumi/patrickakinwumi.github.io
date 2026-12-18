@@ -54,17 +54,16 @@ jobs:
 
       - name: Verify generated academic pages
         run: |
-          echo "Checking generated academic pages..."
           missing=0
 
           for page in \
             index.html \
-            research/index.html \
-            publications/index.html \
-            projects/index.html \
-            teaching/index.html \
-            awards/index.html \
-            contact/index.html
+            research.html \
+            publications.html \
+            projects.html \
+            teaching.html \
+            awards.html \
+            contact.html
           do
             if [ -f "_site/$page" ]; then
               echo "FOUND: $page"
@@ -73,6 +72,13 @@ jobs:
               missing=1
             fi
           done
+
+          if [ "$missing" -ne 0 ]; then
+            exit 1
+          fi
+
+          echo "All academic pages verified."
+
 
           echo "Generated HTML files:"
           find _site -name "*.html" | sort
