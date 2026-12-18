@@ -1,34 +1,38 @@
+
 ---
 permalink: /
-title: "Learning and Intelligence Across Biological and Artificial Systems"
+title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
+I am an interdisciplinary artificial intelligence researcher and Ph.D. student in Learning Sciences at Clemson University, USA.
 
-I am an interdisciplinary artificial intelligence researcher and Ph.D. student in Learning Sciences at Clemson University. My research investigates learning as a fundamental property of intelligence across biological and artificial systems. Bridging computational neuroscience, cognitive modeling, and machine learning, I explore foundational questions concerning learning, adaptation, reasoning, and intelligent behavior. My goal is to advance trustworthy, adaptive, and human-centered artificial intelligence. My interdisciplinary perspective is informed by an MSc in Applied Artificial Intelligence and Data Analytics and a BSc in Biochemistry, integrating computational and biological perspectives on intelligence.
+My research lies at the intersection of artificial intelligence, computational neuroscience, cognitive modeling, and learning sciences, with a particular interest in understanding intelligence across biological and artificial systems.
 
-## Research Interests
+My academic background integrates computational and biological sciences, informed by an MSc in Applied Artificial Intelligence and Data Analytics and a BSc in Biochemistry.
 
-- Artificial Intelligence and Machine Learning
-- Computational Neuroscience
-- Cognitive Modeling
-- Computational Intelligence
-- Reinforcement Learning
-- Explainable Artificial Intelligence
-- Neuro-Symbolic Artificial Intelligence
-- Human-Centered Artificial Intelligence
-- AI Applications in Healthcare, Education, and Scientific Discovery
+## Research at a Glance
 
-## Research Vision
+My work explores the computational foundations of learning, reasoning, and adaptation, with the broader objective of advancing trustworthy, adaptive, and human-centered intelligent systems.
 
-My research seeks to understand the fundamental principles of learning and intelligence across biological and artificial systems. I am particularly interested in how insights from neuroscience and cognitive science can inform the development of intelligent systems capable of learning, reasoning, and adapting to complex environments.
+For a detailed overview of my research agenda, visit my [Research](/research/) page.
 
 ## Education
 
-- **Ph.D. in Learning Sciences (In Progress)** — Clemson University
-- **MSc in Applied Artificial Intelligence and Data Analytics**
-- **BSc in Biochemistry**
+**Ph.D. in Learning Sciences (In Progress)**  
+Clemson University, USA
 
+**MSc in Applied Artificial Intelligence and Data Analytics**
+
+**BSc in Biochemistry**
+
+## Academic Contributions
+
+Explore my scholarly [Publications](/publications/), research [Projects](/projects/), [Teaching](/teaching/), and [Honors & Awards](/awards/).
+
+## Curriculum Vitae
+
+[View my academic curriculum vitae](https://docs.google.com/document/d/1MNk06BpxxIHfWjOQFIq0JRzWclBCjQ8p/edit).
