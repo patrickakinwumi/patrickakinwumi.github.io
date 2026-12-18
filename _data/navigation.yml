@@ -9,10 +9,13 @@ main:
     url: /publications/
 
   - title: "Projects"
-    url: /portfolio/
+    url: /projects/
 
   - title: "Teaching"
     url: /teaching/
+
+  - title: "Honors & Awards"
+    url: /awards/
 
   - title: "CV"
     url: "https://docs.google.com/document/d/1MNk06BpxxIHfWjOQFIq0JRzWclBCjQ8p/edit"
