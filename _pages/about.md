@@ -1,12 +1,9 @@
 
 ---
 layout: single
-permalink: /about/
+permalink: /
 title: "About Me"
 author_profile: true
-redirect_from:
-  - /about/
-  - /about.html
 ---
 
 I am an interdisciplinary Artificial Intelligence and Machine Learning researcher and a Ph.D. student in Learning Sciences at [Clemson University](https://www.clemson.edu/), United States. My research centers on understanding learning and intelligence across biological and artificial systems. I am particularly interested in how computational neuroscience, cognitive modeling, and machine learning can advance our understanding of intelligence and inform the development of adaptive, interpretable, and trustworthy intelligent systems.
