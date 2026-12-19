@@ -17,8 +17,11 @@ main:
   - title: "Honors & Awards"
     url: /awards.html
 
+  - title: "Service"
+    url: /service.html
+
   - title: "CV"
-    url: "https://docs.google.com/document/d/1MNk06BpxxIHfWjOQFIq0JRzWclBCjQ8p/edit"
+    url: https://docs.google.com/document/d/1MNk06BpxxIHfWjOQFIq0JRzWclBCjQ8p/edit
 
   - title: "Contact"
     url: /contact.html
