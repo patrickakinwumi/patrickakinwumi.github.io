@@ -36,3 +36,66 @@
     "layout/archive",
     "layout/sidebar"
 ;
+/* Academic website typography */
+
+html {
+    font-size: 17px;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, a, li, dt, dd,
+.masthead,
+.greedy-nav,
+.page__content,
+.page__title,
+.author__name,
+.author__bio,
+.author__urls,
+.sidebar,
+.page__footer {
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+body {
+    line-height: 1.65;
+}
+
+.page__title {
+    font-size: 2rem;
+    color: #17384c;
+}
+
+.page__content h2 {
+    font-size: 1.5rem;
+    color: #17384c;
+}
+
+.page__content h3 {
+    font-size: 1.2rem;
+    color: #17384c;
+}
+
+.author__avatar img {
+    width: 170px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    padding: 0;
+    border: none;
+}
+
+.author__name {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.greedy-nav a {
+    font-size: 16px;
+}
+
+.page__content p,
+.page__content li {
+    font-size: 17px;
+    line-height: 1.65;
+}
