@@ -6,38 +6,27 @@ permalink: /
 author_profile: true
 ---
 
-<p>
-I am an interdisciplinary artificial intelligence researcher and
-Ph.D. student in Learning Sciences at Clemson University, USA.
-My research lies at the intersection of machine learning,
-computational neuroscience, cognitive modeling, and learning sciences.
-</p>
+<p>I am an interdisciplinary artificial intelligence researcher and Ph.D. student in Learning Sciences at Clemson University, USA. My research lies at the intersection of machine learning, computational neuroscience, cognitive modeling, and learning sciences.</p>
 
-<p>
-My research is driven by a fundamental interest in understanding
-how biological and artificial systems learn, represent knowledge,
-reason, and adapt to changing environments.
-</p>
+<p>My research seeks to understand the computational principles underlying learning, reasoning, memory, and adaptation across biological and artificial systems. I am particularly interested in how insights from biological cognition can inform the development of intelligent, adaptive, and trustworthy computational systems.</p>
 
-<p>
-My academic background combines computational and biological
-sciences, with an MSc in Applied Artificial Intelligence and
-Data Analytics and a BSc in Biochemistry.
-</p>
+<p>My academic background bridges computational and biological sciences, with an MSc in Applied Artificial Intelligence and Data Analytics and a BSc in Biochemistry.</p>
 
 <h2>News</h2>
 
-<div class="academic-news">
-  {% assign news = site.data.news | sort: "date" | reverse %}
+{% assign news = site.data.news | sort: "date" | reverse %}
+{% if news.size > 0 %}
+<ul>
   {% for item in news %}
-    <p>
-      <strong>{{ item.date | date: "%b %Y" }}</strong>
-      — {{ item.content | markdownify | remove: '<p>' | remove: '</p>' }}
-    </p>
-  {% else %}
-    <p>Research and academic updates will appear here.</p>
+  <li>
+    <strong>[{{ item.date | date: "%b %Y" }}]</strong>
+    {{ item.content }}
+  </li>
   {% endfor %}
-</div>
+</ul>
+{% else %}
+<p>Research and academic updates will appear here.</p>
+{% endif %}
 
 <h2>Research Interests</h2>
 
